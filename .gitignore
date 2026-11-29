@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Local signing credentials
+keystore.properties
+*.jks
+*.keystore
+
+# Local Android configuration
+local.properties
+
+# Build outputs
+**/build/
+.gradle/

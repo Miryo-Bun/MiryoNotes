@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiryoNotes</string>
+    <string name="open_txt_label">MiryoNotes — текстовая заметка</string>
+    <string name="open_md_label">MiryoNotes — Markdown-заметка</string>
+</resources>
